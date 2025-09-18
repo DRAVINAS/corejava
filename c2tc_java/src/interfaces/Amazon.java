@@ -1,10 +1,19 @@
 package interfaces;
 
 public interface Amazon {
-	int serviceCharge=100;//static final variable
-	void addcharge();//abstract  method
-	default void display() {
-		System.out.println("welcome");
+	
+	void welcome();// abstract method
+	void thankyou();// abstract method
+	
+	default void serviceCharge() {
+		
+	int amt=100;
+	System.out.println("the service charge is"+amt);
+	
+}
+	static void about() {
+		System.out.println("this is a ecommerce website");
+		
 	}
 	
 

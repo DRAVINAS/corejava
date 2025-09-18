@@ -2,13 +2,14 @@ package interfaces;
 
 public class Exec {
     public static void main(String[] args) {
-        Amazon user1 = new NonPrimeuser();
-        Amazon user2 = new PrimeUser();
+        Amazon.about();
+        Amazon a;
+        a=new NonPrimeuser();
+        a.welcome();
+        a.thankyou();
+        
+        
 
-        user1.display();
-        user1.addcharge();
-
-        user2.display();
-        user2.addcharge();
+      
     }
 }
